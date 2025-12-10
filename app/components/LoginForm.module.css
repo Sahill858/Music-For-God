@@ -1,0 +1,110 @@
+/* components/LoginForm.module.css */
+
+/* --- Card Container --- */
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Elevated shadow */
+  padding: 3rem 2.5rem;
+  width: 100%;
+  max-width: 400px; /* Constrain width for a professional look */
+}
+
+/* --- Typography --- */
+.title {
+  font-size: 1.75rem;
+  color: #1a202c; /* Dark text */
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #4a5568; /* Muted subtitle */
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* --- Input Fields --- */
+.inputGroup {
+  margin-bottom: 1.5rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: #4299e1; /* Light blue focus */
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.3);
+}
+
+/* --- Button Styling --- */
+.button {
+  background-color: #4299e1; /* Primary blue button */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.button:hover:not(:disabled) {
+  background-color: #3182ce;
+}
+
+.button:disabled {
+  background-color: #90cdf4;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+/* --- Error and Link --- */
+.error {
+  color: #e53e3e; /* Red error text */
+  background-color: #fff5f5;
+  border: 1px solid #feb2b2;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.footerLink {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+.footerLink a {
+  color: #4299e1;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footerLink a:hover {
+  text-decoration: underline;
+}
